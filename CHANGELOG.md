@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09
+
+### Fixed
+- GitHub Pages のデプロイが GitHub 側の一時的なエラー（アップロード直後の artifact が見えない・「Deployment failed, try again later」）でたびたび失敗し、失敗メールが届いていた。アップロードとデプロイを別ジョブに分け、デプロイが失敗したら60秒待って1回だけやり直すようにした。手動で実行できる `workflow_dispatch` も追加
+
 ## 2026-11-01
 
 ### Removed
